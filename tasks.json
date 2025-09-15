@@ -1,0 +1,18 @@
+// Example Tasks
+[
+  {
+    "title": "Check Calendar",
+    "description": "check calendar for meetings.",
+    "status": "not completed"
+  },
+  {
+    "title": "Check emails",
+    "description": "check emails by 5 PM.",
+    "status": "not completed"
+  },
+  {
+    "title": "Finish Project",
+    "description": "Finish project for INF 656",
+    "status": "not completed"
+  }
+]
